@@ -135,7 +135,7 @@ Set a PIN in **Settings > Privacy**. Use **Lock app** in the profile menu to loc
 
 ## Download Apk
 <p align="center">
-  <a href="https://<Rahul-Dahale>.github.io/<Daybook-App>/">
+  <a href="https://github.com/Rahul-Dahale/Daybook-App/releases/download/v1.0.0/app-debug.apk">
     <img src="https://img.shields.io/badge/Download_App-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Click Here">
   </a>
 </p>
