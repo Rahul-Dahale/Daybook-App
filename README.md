@@ -121,13 +121,6 @@ Set a PIN in **Settings > Privacy**. Use **Lock app** in the profile menu to loc
 
 ---
 
-## Live Demo
-<p align="center">
-  <a href="https://<Rahul-Dahale>.github.io/<Daybook-App>/">
-    <img src="https://img.shields.io/badge/Live_Demo-007ec6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Click Here">
-  </a>
-</p>
-
 ## Download Apk
 <p align="center">
   <a href="https://github.com/Rahul-Dahale/Daybook-App/releases/download/v1.0.0/app-debug.apk">
