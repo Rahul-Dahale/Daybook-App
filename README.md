@@ -17,23 +17,22 @@ Write daily entries with photos, rate your day, track tasks and events, and lock
 
 ## Screenshots
 
-> Add your own screenshots to `docs/screenshots/` using the file names below and they will appear here automatically.
+> Add your own screenshots to `docs/` using the file names below and they will appear here automatically.
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/01-login.png" width="200" alt="Login"><br><sub>Login</sub></td>
-    <td align="center"><img src="docs/screenshots/02-home-calendar.png" width="200" alt="Home calendar"><br><sub>Home calendar</sub></td>
-    <td align="center"><img src="docs/screenshots/03-diary-entry.png" width="200" alt="Diary entry"><br><sub>Diary entry</sub></td>
+    <td align="center"><img src="docs/01-login.png" width="200" alt="Login"><br><sub>Login</sub></td>
+    <td align="center"><img src="docs/02-home-calendar.png" width="200" alt="Home calendar"><br><sub>Home calendar</sub></td>
+    <td align="center"><img src="docs/03-diary-entry.png" width="200" alt="Diary entry"><br><sub>Diary entry</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/04-todo.png" width="200" alt="To-do list"><br><sub>To-do list</sub></td>
-    <td align="center"><img src="docs/screenshots/05-events.png" width="200" alt="Events"><br><sub>Events</sub></td>
-    <td align="center"><img src="docs/screenshots/06-settings.png" width="200" alt="Settings"><br><sub>Settings</sub></td>
+    <td align="center"><img src="docs/04-todo.png" width="200" alt="To-do list"><br><sub>To-do list</sub></td>
+    <td align="center"><img src="docs/05-events.png" width="200" alt="Events"><br><sub>Events</sub></td>
+    <td align="center"><img src="docs/06-settings.png" width="200" alt="Settings"><br><sub>Settings</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/07-light-mode.png" width="200" alt="Light mode"><br><sub>Light mode</sub></td>
-    <td align="center"><img src="docs/screenshots/08-pin-lock.png" width="200" alt="PIN lock"><br><sub>PIN lock</sub></td>
-    <td align="center"><img src="docs/screenshots/09-birthday.png" width="200" alt="Birthday theme"><br><sub>Birthday theme</sub></td>
+    <td align="center"><img src="docs/07-light-mode.png" width="200" alt="Light mode"><br><sub>Light mode</sub></td>
+    <td align="center"><img src="docs/09-birthday.png" width="200" alt="Birthday theme"><br><sub>Birthday theme</sub></td>
   </tr>
 </table>
 
