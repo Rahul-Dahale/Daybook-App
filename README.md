@@ -30,10 +30,6 @@ Write daily entries with photos, rate your day, track tasks and events, and lock
     <td align="center"><img src="docs/05-events.png" width="200" alt="Events"><br><sub>Events</sub></td>
     <td align="center"><img src="docs/06-settings.png" width="200" alt="Settings"><br><sub>Settings</sub></td>
   </tr>
-  <tr>
-    <td align="center"><img src="docs/07-light-mode.png" width="200" alt="Light mode"><br><sub>Light mode</sub></td>
-    <td align="center"><img src="docs/09-birthday.png" width="200" alt="Birthday theme"><br><sub>Birthday theme</sub></td>
-  </tr>
 </table>
 
 ---
